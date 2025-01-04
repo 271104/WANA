@@ -1,0 +1,24 @@
+import React, { useState } from "react";
+
+const Home = () => {
+  const [isMapLoaded, setIsMapLoaded] = useState(false);
+
+  return (
+    <div
+      style={{
+        margin: "10px",
+        padding: "10px",
+        width: "97vw",
+        height: "87vh",
+        borderRadius: "0", // Remove border radius for full page
+        boxShadow: "none", // Remove box shadow for full page
+        backgroundImage: `url(${require("../../assets/file.png")})`, // Set the background image
+        backgroundSize: "cover", // Ensure the image covers the entire div
+        backgroundPosition: "center", // Center the image
+        backgroundRepeat: "no-repeat", // Prevent tiling of the image
+      }}
+    ></div>
+  );
+};
+
+export default Home;
