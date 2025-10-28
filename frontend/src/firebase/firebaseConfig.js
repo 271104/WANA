@@ -10,7 +10,7 @@ const firebaseConfig = {
   projectId: "wana-bdca1",
   storageBucket: "wana-bdca1.appspot.com",
   messagingSenderId: "497661880283",
-  appId: "1:497661880283:android:6a996a7fbf71f1d53fe9fe", // Replace with your actual App ID
+  appId: "1:497661880283:android:6a996a7fbf71f1d53fe9fe", 
 };
 
 // Initialize Firebase
